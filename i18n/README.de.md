@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/header.webp" width="100%" alt="3D Animator Lite: aus Text wird 3D-Animation mit Claude Code"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/just-code.webp" width="100%" alt="3D Animator Lite: aus Text wird 3D-Animation mit Claude Code"></a></p>
 
 <h1 align="center">3D Animator Lite: aus Text wird 3D-Animation mit Claude Code</h1>
 

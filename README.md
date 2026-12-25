@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="media/header.webp" width="100%" alt="3D Animator Lite: a steam train carries the words through a red canyon, a T-Rex runs beside it, a zebra with a treasure chest, a pig and a cactus sheriff run over the roofs. 3D animation made with code"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="media/pro/just-code.webp" width="100%" alt="Left the real code, right the film it draws: a black panther tears a poster with the words 3D Animator Lite, a giant gorilla smashes a tower, a boy and his dog surf a giant wave, a pirate ship blows up. 3D animation made with code, no video model"></a></p>
 
 <h1 align="center">3D Animator Lite: text to 3D animation with Claude Code</h1>
 
@@ -215,4 +215,4 @@ Made one? [Show it here](https://github.com/codesiddhant/3d-animator-lite/issues
 
 ## License
 
-MIT for everything in this repository except the films in `media/header.webp`, `media/plain-against-pro.webp`, `media/four-steps.webp`, `media/pro/`, `docs/media/train.mp4`, `docs/media/showreel.mp4`, `docs/media/basic.mp4`, `docs/media/step-*.mp4` and `docs/media/pro/`, which are only here to be looked at. Who and what we learned from: [CREDITS.md](CREDITS.md).
+MIT for everything in this repository except the films in `media/plain-against-pro.webp`, `media/four-steps.webp`, `media/pro/`, `docs/media/train.mp4`, `docs/media/showreel.mp4`, `docs/media/basic.mp4`, `docs/media/step-*.mp4` and `docs/media/pro/`, which are only here to be looked at. Who and what we learned from: [CREDITS.md](CREDITS.md).
