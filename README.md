@@ -24,6 +24,8 @@ https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><b>Eight of our characters climb out of their own drawings.</b><br>Every move, every light and the camera are code. No video model.</p>
 
+<p align="center"><b>Want your own drawing to get up like that?</b> Meet the <a href="https://github.com/codesiddhant/animated-3d-character-maker">Animated 3D Character Maker</a>: one picture in, a painted and rigged 3D character on two legs out, with 71 moves and a face that acts. Claude Code builds it on your own graphics card, no credits per character.</p>
+
 These films were made with **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, the big sister of this free skill: whole films with characters, cuts, a voice, music and a sound for every action. Directed, lit and animated by code. The trailer above and this dogfight have sound:
 
 <!-- FILM dogfight -->
