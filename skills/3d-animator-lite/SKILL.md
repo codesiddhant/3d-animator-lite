@@ -1,6 +1,6 @@
 ---
 name: 3d-animator-lite
-description: Use when someone wants a short 3D animation, a cinematic 3D shot, a seamless 3D loop or a 3D clip from one sentence, made only with code (three.js and shaders): no video model, no 3D models, no pictures, no key.
+description: "Use when someone wants a short 3D animation, a cinematic 3D shot, a seamless 3D loop or a 3D clip from one sentence, made only with code (three.js and shaders): no video model, no 3D models, no pictures, no key."
 ---
 
 # 3d-animator-lite
