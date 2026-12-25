@@ -11,9 +11,13 @@ Ein Satz rein, eine 3D-Animation wie im Kino raus. Dein Agent schreibt sie in th
 
 ## Wie weit kommt 3D-Animation aus Code?
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="Acht unserer Figuren klettern aus ihren eigenen Zeichnungen."></a></p>
+
+<p align="center"><b>Acht unserer Figuren klettern aus ihren eigenen Zeichnungen.</b><br>Jede Bewegung, jedes Licht und die Kamera sind Code. Kein Videomodell.</p>
 
 Diese Filme sind mit **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)** gemacht, der bezahlten Version: Figuren, Schnitte, Stimme, Musik und ein Geräusch zu jeder Bewegung. Regie, Licht und Bewegung, alles aus Code.
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## Warum bezahlst du die KI dafür, ihre eigenen Fehler zu beheben?
 

@@ -11,9 +11,13 @@ Escribe una frase y recibe una animación 3D de cine. Tu agente la escribe en th
 
 ## ¿Hasta dónde llega la animación 3D hecha con código?
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="Ocho de nuestros personajes salen de sus propios dibujos."></a></p>
+
+<p align="center"><b>Ocho de nuestros personajes salen de sus propios dibujos.</b><br>Cada movimiento, cada luz y la cámara son código. Sin modelo de vídeo.</p>
 
 Estas películas se hicieron con **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, la versión de pago: personajes, cortes, voz, música y un sonido para cada acción. Dirección, luz y movimiento, todo con código.
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## ¿Por qué pagas a la IA para que arregle sus propios errores?
 

@@ -11,9 +11,13 @@
 
 ## 用代码做的 3D 动画能有多好看？
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="我们的八个角色从自己的设计图里爬了出来。"></a></p>
+
+<p align="center"><b>我们的八个角色从自己的设计图里爬了出来。</b><br>每一个动作、每一束光和镜头都是代码，没有使用视频模型。</p>
 
 这些影片由付费版 **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)** 制作：完整的故事、角色、剪辑、配音、音乐，每个动作都有声音。灯光、镜头和动作全部由代码完成。
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## 为什么要花钱让 AI 改它自己的错误？
 

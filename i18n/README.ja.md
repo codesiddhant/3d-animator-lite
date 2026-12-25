@@ -11,9 +11,13 @@
 
 ## コードで作る 3D アニメーションはどこまでできる？
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="8人のキャラクターが、自分の設定画から飛び出します。"></a></p>
+
+<p align="center"><b>8人のキャラクターが、自分の設定画から飛び出します。</b><br>動きも光もカメラも、すべてコードです。動画生成モデルは使っていません。</p>
 
 これらの映像は有料版の **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)** で作りました。キャラクター、カット割り、声、音楽、すべての動きに付く効果音。演出も光も動きもコードだけです。
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## AI のミスを直すために、なぜお金を払い続けるのか？
 

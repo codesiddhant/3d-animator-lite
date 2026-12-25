@@ -16,7 +16,9 @@ No AI video model. No Blender. No credits.</p>
 
 ## What can 3D animation with code look like?
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="media/pro/showreel.webp" width="100%" alt="Showreel of 3D animated films made with 3D Animator Pro: a giant snake in a swamp, a plane with a face, a glowing stone monster, a steam train, a fight in the rain, a space ship with teeth and a flying dog sled"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="media/pro/drawing-gets-up.webp" width="100%" alt="Eight 3D animated characters climb out of their own drawing sheets and dance: an explorer, a robot, a toad king, an orange T-Rex, a penguin, a sorceress, a samurai and a unicorn. 3D character animation made with code"></a></p>
+
+<p align="center"><b>Eight of our characters climb out of their own drawings.</b><br>Every move, every light and the camera are code. No video model.</p>
 
 These films were made with **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, the big sister of this free skill: whole films with characters, cuts, a voice, music and a sound for every action. Directed, lit and animated by code. Turn the sound on for these:
 

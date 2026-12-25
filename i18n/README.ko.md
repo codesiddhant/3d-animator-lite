@@ -11,9 +11,13 @@
 
 ## 코드로 만든 3D 애니메이션은 어디까지 가능할까?
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="여덟 캐릭터가 자기 그림 속에서 걸어 나옵니다."></a></p>
+
+<p align="center"><b>여덟 캐릭터가 자기 그림 속에서 걸어 나옵니다.</b><br>움직임도 빛도 카메라도 모두 코드입니다. 영상 생성 모델은 쓰지 않았습니다.</p>
 
 이 영상들은 유료판 **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)** 로 만들었습니다. 캐릭터, 컷, 목소리, 음악, 모든 동작의 효과음까지. 연출, 조명, 움직임이 모두 코드입니다.
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## 왜 AI의 실수를 고치는 데 돈을 내나요?
 

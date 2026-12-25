@@ -11,9 +11,13 @@
 
 ## Jusqu’où va l’animation 3D faite avec du code ?
 
-<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/drawing-gets-up.webp" width="100%" alt="Huit de nos personnages sortent de leurs propres dessins."></a></p>
+
+<p align="center"><b>Huit de nos personnages sortent de leurs propres dessins.</b><br>Chaque mouvement, chaque lumière et la caméra sont du code. Aucun modèle vidéo.</p>
 
 Ces films ont été faits avec **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, la version payante : personnages, montage, voix, musique et un son pour chaque action. Mise en scène, lumière et mouvement, tout en code.
+
+<p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
 ## Pourquoi payer l’IA pour corriger ses propres erreurs ?
 

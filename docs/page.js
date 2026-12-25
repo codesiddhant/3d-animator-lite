@@ -2,7 +2,7 @@
 const $ = (q, a = document) => a.querySelector(q), $$ = (q, a = document) => [...a.querySelectorAll(q)];
 addEventListener('scroll', () => $('header.top').classList.toggle('on', scrollY > innerHeight * 0.72), { passive: true });
 // films start when they come into the picture and stop when they leave it
-const eye = new IntersectionObserver((L) => L.forEach(({ target: v, isIntersecting }) => { if (isIntersecting) { if (v.dataset.src) { v.src = v.dataset.src; delete v.dataset.src; } v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '160px' });
+const eye = new IntersectionObserver((L) => L.forEach(({ target: v, isIntersecting }) => { if (isIntersecting) { if (v.dataset.src) { v.src = (innerWidth <= 860 && v.dataset.phone) || v.dataset.src; delete v.dataset.src; } v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '160px' });
 $$('video[data-src]').forEach((v) => eye.observe(v));
 const reel = $('#reel'), sound = $('#sound'); sound.addEventListener('click', () => { reel.muted = !reel.muted; if (!reel.muted) { reel.currentTime = 0; reel.play(); } sound.textContent = reel.muted ? 'Play with sound' : 'Sound off'; });
 // two films of the same scene, one line between them
