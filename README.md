@@ -22,7 +22,11 @@ These films were made with **[3D Animator Pro](https://www.siddhantgour.com/stor
 
 <!-- FILM showreel -->
 
+https://github.com/user-attachments/assets/e11446d0-ca0e-4caf-b6f0-3e641044bd27
+
 <!-- FILM dogfight -->
+
+https://github.com/user-attachments/assets/e0f02e5c-c566-42cf-94d9-9d1d34b8d9f5
 
 | | | |
 |---|---|---|
