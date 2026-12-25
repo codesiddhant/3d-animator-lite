@@ -1,0 +1,8 @@
+{
+  "name": "alpha-studio-07",
+  "owner": { "name": "Siddhant Gour", "url": "https://www.siddhantgour.com" },
+  "metadata": { "description": "3D animation with code, for coding agents" },
+  "plugins": [
+    { "name": "3d-animator-lite", "source": "./", "description": "One sentence in, one cinematic 3D animation out. Only code: three.js and shaders, rendered on your own computer." }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "3d-animator-lite",
+  "version": "1.0.0",
+  "description": "A Claude Code skill that turns one sentence into a cinematic 3D animation. Only code (three.js and shaders): no Blender, no video model, no API key.",
+  "keywords": ["claude-code", "claude-skill", "agent-skills", "3d-animation", "three.js", "threejs", "webgl", "shaders", "text-to-3d", "procedural", "codex", "antigravity"],
+  "homepage": "https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=package",
+  "repository": { "type": "git", "url": "git+https://github.com/codesiddhant/3d-animator-lite.git" },
+  "bugs": "https://github.com/codesiddhant/3d-animator-lite/issues",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "stills": "node render.mjs --stills",
+    "video": "node render.mjs --video"
+  },
+  "dependencies": {
+    "puppeteer-core": "25.19.0",
+    "three": "0.185.1"
+  }
+}

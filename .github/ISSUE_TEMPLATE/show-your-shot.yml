@@ -1,0 +1,24 @@
+name: Show your shot
+description: You made a 3D animation with it? Show it.
+title: "Shot: "
+labels: ["showcase"]
+body:
+  - type: textarea
+    id: sentence
+    attributes:
+      label: The sentence you typed
+      placeholder: "A single red umbrella on an empty beach, a storm is coming."
+    validations:
+      required: true
+  - type: textarea
+    id: film
+    attributes:
+      label: The film
+      description: Drag the MP4 or a picture into this field.
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Agent and computer (if you like)
+      placeholder: "Claude Code, MacBook M3"

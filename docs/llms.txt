@@ -1,0 +1,44 @@
+# 3D Animator Lite
+
+> Type one sentence, get a cinematic 3D animation. A free Claude Code skill that writes three.js code and renders an MP4 on your own computer: no Blender, no AI video model, no credits. Play with the live 3D demo.
+
+Source: https://github.com/codesiddhant/3d-animator-lite
+Paid version with characters, cuts, voice, music and sound: https://www.siddhantgour.com/store/3d-animator
+
+## Questions
+
+### What is 3D Animator Lite?
+
+A free, open source skill for Claude Code and other coding agents. You type one sentence, the agent writes the scene in JavaScript with three.js and shaders, and your own computer renders it as an MP4 in 1920 x 1080. One shot of 6 to 10 seconds that loops for ever.
+
+### Is this an AI video generator?
+
+No. An AI video model guesses pixels. Here a language model writes a program, and the program draws every picture. The same second always looks the same, and you can change the colour of the boat without losing the wave.
+
+### How is it different from Sora, Veo, Kling or Seedance?
+
+Those models are strong at real people and photo-real single clips. A film made of code is strong where they are weak: the same character in every shot, a camera that does what you say, small corrections without a new generation, and no credits per try.
+
+### Do I need Blender or three.js skills?
+
+No. You write the sentence, your agent writes the code. If you do know three.js, everything is plain JavaScript you can open and change.
+
+### What does it cost?
+
+The Lite skill is free under the MIT license. You need a coding agent such as Claude Code and a computer with a graphics card. The rendering happens there, so there are no credits per video. 3D Animator Pro is paid once.
+
+### How long does a render take?
+
+Measured on a MacBook with M4 Pro in 1920 x 1080: the lantern loop took a minute and a half, the paper boat under 4 minutes, 24 seconds of a Pro film with characters 9 minutes and 38 seconds. On an RTX 5090 the same 24 seconds took 3 minutes and 17 seconds.
+
+### Can it make characters, talking faces, music and whole stories?
+
+That is what 3D Animator Pro is for: whole films with cuts, characters that act, a voice, captions on the words, music and a sound for every action.
+
+### Does it work with Codex, Antigravity, Cursor or OpenCode?
+
+It is a folder with a SKILL.md, the open format for agent skills. We work with it in Claude Code. For Codex, put the folder into ~/.agents/skills. For other agents, use the folder where they look for skills.
+
+### May I use the films for my work?
+
+Yes. The code is MIT, and what you make with it is yours.

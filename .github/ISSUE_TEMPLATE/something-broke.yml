@@ -1,0 +1,20 @@
+name: Something broke
+description: It does not start, a picture is black, the film jumps
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System, Node version, graphics card
+  - type: textarea
+    id: log
+    attributes:
+      label: What the terminal said
+      render: text

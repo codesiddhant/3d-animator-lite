@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codesiddhant.github.io/3d-animator-lite/sitemap.xml
