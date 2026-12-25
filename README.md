@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="media/pro/just-code.webp" width="100%" alt="Left the real code, right the film it draws: a black panther tears a poster with the words 3D Animator Lite, a giant gorilla smashes a tower, a boy and his dog surf a giant wave, a pirate ship blows up. 3D animation made with code, no video model"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="media/pro/trailer-loop.webp" width="100%" alt="Trailer: a boy and his dog fall out of the sky onto a giant wave, a giant gorilla rises out of the sea, smashes a tower and roars. 3D animation made with code, no video model"></a></p>
 
 <h1 align="center">3D Animator Lite: text to 3D animation with Claude Code</h1>
 
@@ -7,6 +7,10 @@ One sentence in, a cinematic 3D animation out. Your coding agent writes it in th
 No AI video model. No Blender. No credits.</p>
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="media/button-pro.png" width="340" alt="Get 3D Animator Pro"></a>&nbsp;&nbsp;<a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="media/button-live.png" width="340" alt="Play the live 3D demo in your browser"></a></p>
+
+<!-- FILM trailer -->
+
+https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff5a1f" alt="MIT license"></a> <img src="https://img.shields.io/badge/three.js-r185-141116" alt="three.js r185"> <img src="https://img.shields.io/badge/Claude%20Code-skill-141116" alt="Claude Code skill"> <img src="https://img.shields.io/badge/video%20model-none-141116" alt="No video model"></p>
 
@@ -20,11 +24,7 @@ No AI video model. No Blender. No credits.</p>
 
 <p align="center"><b>Eight of our characters climb out of their own drawings.</b><br>Every move, every light and the camera are code. No video model.</p>
 
-These films were made with **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, the big sister of this free skill: whole films with characters, cuts, a voice, music and a sound for every action. Directed, lit and animated by code. Turn the sound on for these:
-
-<!-- FILM showreel -->
-
-https://github.com/user-attachments/assets/e11446d0-ca0e-4caf-b6f0-3e641044bd27
+These films were made with **[3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)**, the big sister of this free skill: whole films with characters, cuts, a voice, music and a sound for every action. Directed, lit and animated by code. The trailer above and this dogfight have sound:
 
 <!-- FILM dogfight -->
 
@@ -215,4 +215,4 @@ Made one? [Show it here](https://github.com/codesiddhant/3d-animator-lite/issues
 
 ## License
 
-MIT for everything in this repository except the films in `media/plain-against-pro.webp`, `media/four-steps.webp`, `media/pro/`, `docs/media/train.mp4`, `docs/media/showreel.mp4`, `docs/media/basic.mp4`, `docs/media/step-*.mp4` and `docs/media/pro/`, which are only here to be looked at. Who and what we learned from: [CREDITS.md](CREDITS.md).
+MIT for everything in this repository except the films in `media/plain-against-pro.webp`, `media/four-steps.webp`, `media/pro/`, `docs/media/train.mp4`, `docs/media/basic.mp4`, `docs/media/step-*.mp4` and `docs/media/pro/`, which are only here to be looked at. Who and what we learned from: [CREDITS.md](CREDITS.md).

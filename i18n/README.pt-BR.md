@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/just-code.webp" width="100%" alt="3D Animator Lite: de texto para animação 3D com Claude Code"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/trailer-loop.webp" width="100%" alt="Trailer: a boy and his dog fall out of the sky onto a giant wave, a giant gorilla rises out of the sea, smashes a tower and roars. 3D animation made with code, no video model"></a></p>
 
 <h1 align="center">3D Animator Lite: de texto para animação 3D com Claude Code</h1>
 
@@ -6,6 +6,10 @@
 Escreva uma frase e receba uma animação 3D de cinema. Seu agente escreve em three.js e o seu próprio computador desenha.<br>Sem modelo de vídeo, sem Blender, sem créditos.</p>
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/button-pro.png" width="340" alt="Obter o 3D Animator Pro"></a>&nbsp;&nbsp;<a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/button-live.png" width="340" alt="3D live"></a></p>
+
+<!-- FILM trailer -->
+
+https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> · <b>Português</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a></p>
 

@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/just-code.webp" width="100%" alt="3D Animator Lite：Claude Code で文章から 3D アニメーション"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/trailer-loop.webp" width="100%" alt="Trailer: a boy and his dog fall out of the sky onto a giant wave, a giant gorilla rises out of the sea, smashes a tower and roars. 3D animation made with code, no video model"></a></p>
 
 <h1 align="center">3D Animator Lite：Claude Code で文章から 3D アニメーション</h1>
 
@@ -6,6 +6,10 @@
 一文を書くだけで、映画のような 3D アニメーションができます。コーディングエージェントが three.js で書き、あなたのパソコンが描きます。<br>AI 動画モデルも Blender もクレジットも不要です。</p>
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/button-pro.png" width="340" alt="3D Animator Pro を手に入れる"></a>&nbsp;&nbsp;<a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/button-live.png" width="340" alt="3D live"></a></p>
+
+<!-- FILM trailer -->
+
+https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a></p>
 

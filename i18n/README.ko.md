@@ -1,4 +1,4 @@
-<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/just-code.webp" width="100%" alt="3D Animator Lite: Claude Code로 글을 3D 애니메이션으로"></a></p>
+<p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/trailer-loop.webp" width="100%" alt="Trailer: a boy and his dog fall out of the sky onto a giant wave, a giant gorilla rises out of the sea, smashes a tower and roars. 3D animation made with code, no video model"></a></p>
 
 <h1 align="center">3D Animator Lite: Claude Code로 글을 3D 애니메이션으로</h1>
 
@@ -6,6 +6,10 @@
 한 문장을 쓰면 영화 같은 3D 애니메이션이 나옵니다. 코딩 에이전트가 three.js로 쓰고, 내 컴퓨터가 그립니다.<br>AI 영상 모델도, Blender도, 크레딧도 필요 없습니다.</p>
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/button-pro.png" width="340" alt="3D Animator Pro 받기"></a>&nbsp;&nbsp;<a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/button-live.png" width="340" alt="3D live"></a></p>
+
+<!-- FILM trailer -->
+
+https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a></p>
 
