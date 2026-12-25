@@ -5,6 +5,13 @@
 Source: https://github.com/codesiddhant/3d-animator-lite
 Paid version with characters, cuts, voice, music and sound: https://www.siddhantgour.com/store/3d-animator
 
+## Lite and Pro side by side
+
+- Lite, free: one shot of 6 to 10 seconds, sea, sky, rain, mist and light, no characters, no sound, one look like film.
+- Pro, paid once: whole films with cuts, characters that act, run and fight, voice, music and a sound for every action, twelve looks; after a change only the pictures that changed are drawn again.
+- Both beside each other, with films and the price in your country: https://www.siddhantgour.com/guides/3d-animator-lite
+- Pro: https://www.siddhantgour.com/store/3d-animator
+
 ## Questions
 
 ### What is 3D Animator Lite?
