@@ -1,6 +1,6 @@
 <p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/cover-loop.webp" width="100%" alt="Trailer of 3D Animator: 3D scenes drawn by code, no video model, no Blender, 0 video credits"></a></p>
 
-<h1 align="center">3D Animator Lite：用 Claude Code 把文字变成 3D 动画</h1>
+<h1 align="center">3D Animator Lite：用 Claude 制作动画电影</h1>
 
 <p align="center"><b>别再反复生成，开始当导演。</b><br>
 输入一句话，得到一段电影感 3D 动画。你的编程智能体用 three.js 写出它，你自己的电脑把它画出来。<br>不用 AI 视频模型，不用 Blender，不用积分。</p>

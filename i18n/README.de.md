@@ -1,6 +1,6 @@
 <p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/cover-loop.webp" width="100%" alt="Trailer of 3D Animator: 3D scenes drawn by code, no video model, no Blender, 0 video credits"></a></p>
 
-<h1 align="center">3D Animator Lite: aus Text wird 3D-Animation mit Claude Code</h1>
+<h1 align="center">3D Animator Lite: Animationsfilme mit Claude</h1>
 
 <p align="center"><b>Hör auf zu generieren. Fang an, Regie zu führen.</b><br>
 Ein Satz rein, eine 3D-Animation wie im Kino raus. Dein Agent schreibt sie in three.js, dein eigener Rechner zeichnet sie.<br>Kein KI-Videomodell, kein Blender, keine Credits.</p>

@@ -1,6 +1,6 @@
 <p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/cover-loop.webp" width="100%" alt="Trailer of 3D Animator: 3D scenes drawn by code, no video model, no Blender, 0 video credits"></a></p>
 
-<h1 align="center">3D Animator Lite：Claude Code で文章から 3D アニメーション</h1>
+<h1 align="center">3D Animator Lite：Claude で作るアニメーション映画</h1>
 
 <p align="center"><b>生成をやめて、監督になろう。</b><br>
 一文を書くだけで、映画のような 3D アニメーションができます。コーディングエージェントが three.js で書き、あなたのパソコンが描きます。<br>AI 動画モデルも Blender もクレジットも不要です。</p>

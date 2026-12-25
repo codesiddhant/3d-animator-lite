@@ -1,6 +1,6 @@
 <p align="center"><a href="https://codesiddhant.github.io/3d-animator-lite/"><img src="../media/pro/cover-loop.webp" width="100%" alt="Trailer of 3D Animator: 3D scenes drawn by code, no video model, no Blender, 0 video credits"></a></p>
 
-<h1 align="center">3D Animator Lite: de texto a animación 3D con Claude Code</h1>
+<h1 align="center">3D Animator Lite: películas de animación con Claude</h1>
 
 <p align="center"><b>Deja de generar. Empieza a dirigir.</b><br>
 Escribe una frase y recibe una animación 3D de cine. Tu agente la escribe en three.js y tu propio ordenador la dibuja.<br>Sin modelo de vídeo, sin Blender, sin créditos.</p>
