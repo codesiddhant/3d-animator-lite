@@ -85,8 +85,10 @@ Sobald du Menschen, Tiere, Schnitte, eine Stimme, Musik oder eine Geschichte wil
 
 **Muss ich Blender oder three.js können?** Nein. Du schreibst den Satz, dein Agent den Code.
 
-**Darf ich das beruflich nutzen?** Ja. Der Code steht unter MIT, und was du damit machst, gehört dir.
+**Darf ich das beruflich nutzen?** Ja. Du darfst es kostenlos auch beruflich nutzen, und was du damit machst, gehört dir.
 
 ---
 
-[English README](../README.md) · [MIT](../LICENSE)
+[English README](../README.md) · [Lizenz](../LICENSE)
+
+**Lizenz:** Die Nutzung ist kostenlos, auch beruflich. Ohne schriftliche Erlaubnis von Siddhant Gour darf niemand den Skill selbst veröffentlichen, verkaufen, weitergeben oder weiterverbreiten, auch nicht stark verändert. Wer es tut, muss mit rechtlichen Schritten rechnen.

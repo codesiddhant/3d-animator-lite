@@ -9,7 +9,7 @@ Paid version with characters, cuts, voice, music and sound: https://www.siddhant
 
 ### What is 3D Animator Lite?
 
-A free, open source skill for Claude Code and other coding agents. You type one sentence, the agent writes the scene in JavaScript with three.js and shaders, and your own computer renders it as an MP4 in 1920 x 1080. One shot of 6 to 10 seconds that loops for ever.
+A free skill for Claude Code and other coding agents. You type one sentence, the agent writes the scene in JavaScript with three.js and shaders, and your own computer renders it as an MP4 in 1920 x 1080. One shot of 6 to 10 seconds that loops for ever.
 
 ### Is this an AI video generator?
 
@@ -25,7 +25,7 @@ No. You write the sentence, your agent writes the code. If you do know three.js,
 
 ### What does it cost?
 
-The Lite skill is free under the MIT license. You need a coding agent such as Claude Code and a computer with a graphics card. The rendering happens there, so there are no credits per video. 3D Animator Pro is paid once.
+The Lite skill is free to use, also for paid work. The skill itself may not be resold, shared or redistributed without written permission, also not after heavy modification. You need a coding agent such as Claude Code and a computer with a graphics card. The rendering happens there, so there are no credits per video. 3D Animator Pro is paid once.
 
 ### How long does a render take?
 
@@ -41,4 +41,4 @@ It is a folder with a SKILL.md, the open format for agent skills. We work with i
 
 ### May I use the films for my work?
 
-Yes. The code is MIT, and what you make with it is yours.
+Yes. The skill is free to use, also for paid work, and what you make with it is yours. Only the skill itself may not be passed on or sold.

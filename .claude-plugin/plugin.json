@@ -1,10 +1,10 @@
 {
   "name": "3d-animator-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turns one sentence into a cinematic 3D animation: the agent writes three.js code and renders an MP4 on your own computer. No Blender, no AI video model, no credits.",
   "author": { "name": "Siddhant Gour", "url": "https://www.siddhantgour.com" },
   "homepage": "https://codesiddhant.github.io/3d-animator-lite/",
   "repository": "https://github.com/codesiddhant/3d-animator-lite",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": ["3d-animation", "threejs", "text-to-3d", "text-to-video", "shaders", "webgl", "motion-graphics", "procedural"]
 }

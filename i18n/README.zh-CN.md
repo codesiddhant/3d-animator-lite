@@ -85,8 +85,10 @@ Use 3d-animator-lite: a single red umbrella on an empty beach, a storm is coming
 
 **需要会 Blender 或 three.js 吗？** 不需要。你写句子，智能体写代码。
 
-**可以商用吗？** 可以。代码是 MIT 许可，你做出来的影片属于你。
+**可以商用吗？** 可以。工作中也可免费使用，你做出来的影片属于你。
 
 ---
 
-[English README](../README.md) · [MIT](../LICENSE)
+[English README](../README.md) · [许可](../LICENSE)
+
+**许可：** 可免费使用，也可用于工作。未经 Siddhant Gour 书面许可，任何人不得发布、转售、分享或再分发本技能，即使经过大幅修改也不行。违者可能面临法律诉讼。

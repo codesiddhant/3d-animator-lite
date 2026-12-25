@@ -85,8 +85,10 @@ Dès que vous voulez des personnages, des animaux, du montage, une voix, de la m
 
 **Faut-il connaître Blender ou three.js ?** Non. Vous écrivez la phrase, l’agent écrit le code.
 
-**Puis-je m’en servir pour mon travail ?** Oui. Le code est sous licence MIT, et ce que vous en faites est à vous.
+**Puis-je m’en servir pour mon travail ?** Oui. C’est gratuit, aussi pour le travail, et ce que vous en faites est à vous.
 
 ---
 
-[English README](../README.md) · [MIT](../LICENSE)
+[English README](../README.md) · [Licence](../LICENSE)
+
+**Licence :** L’utilisation est gratuite, aussi au travail. Sans l’autorisation écrite de Siddhant Gour, personne ne peut publier, revendre, partager ou redistribuer le skill, même fortement modifié. Quiconque le fait s’expose à des poursuites.

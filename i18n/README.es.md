@@ -85,8 +85,10 @@ En cuanto quieras personas, animales, cortes, voz, música o una historia. **[Co
 
 **¿Hay que saber Blender o three.js?** No. Tú escribes la frase, el agente escribe el código.
 
-**¿Puedo usarlo en mi trabajo?** Sí. El código es MIT y lo que haces con él es tuyo.
+**¿Puedo usarlo en mi trabajo?** Sí. Es gratis, también para el trabajo, y lo que haces con él es tuyo.
 
 ---
 
-[English README](../README.md) · [MIT](../LICENSE)
+[English README](../README.md) · [Licencia](../LICENSE)
+
+**Licencia:** Se puede usar gratis, también en el trabajo. Sin permiso escrito de Siddhant Gour, nadie puede publicar, revender, compartir ni redistribuir la skill, tampoco muy modificada. Quien lo haga se expone a acciones legales.
