@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#0b1020"/>
+<meta name="description" content="Touch-first 3D animation playground rendered on your phone."/>
+<title>Animator Lite — Mobile 3D Studio</title>
+</head>
+<body>
+<div id="app">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">A</span><span>animator<span class="brand-muted">lite</span></span></a><div class="top-actions"><span class="local-badge"><i></i> ON-DEVICE</span><button class="icon-btn" id="fullscreenBtn">⛶</button></div></header>
+<main class="workspace">
+<section class="stage-panel"><div class="stage-heading"><div><p class="eyebrow">3D WORKSPACE</p><h1>Your scene, in motion.</h1></div><span class="live-pill"><i></i> LIVE PREVIEW</span></div>
+<div class="viewport-wrap"><div id="viewport" aria-label="Interactive 3D preview"></div><div class="viewport-overlay top-left"><span class="view-chip">PERSPECTIVE <b>·</b> REALTIME</span></div><div class="viewport-overlay bottom-left"><span class="hint">↔ Drag to orbit · Pinch / scroll to zoom</span></div><button class="capture-btn" id="captureBtn">⇩</button></div>
+<div class="transport"><div class="transport-left"><button class="play-btn" id="playBtn">Ⅱ</button><span class="timecode" id="timecode">00:00.0</span></div><div class="timeline"><div class="timeline-track"><div class="timeline-progress" id="timelineProgress"></div><span class="timeline-head" id="timelineHead"></span></div></div><span class="duration">00:10</span></div></section>
+<aside class="control-panel"><div class="panel-title"><div><p class="eyebrow">SCENE BUILDER</p><h2>Build a world</h2></div><span class="step-count">01 / 03</span></div>
+<label class="field-label" for="promptInput">Describe your scene</label><div class="prompt-wrap"><textarea id="promptInput" rows="2" placeholder="A calm ocean under a glowing sunset..."></textarea><button id="applyPromptBtn" class="prompt-submit">↗</button></div><p class="helper">Try a prompt or choose a ready-made scene below.</p>
+<div class="section-row"><span class="field-label">START WITH A SCENE</span><span class="tiny-muted">4 PRESETS</span></div>
+<div class="preset-grid"><button class="preset-card active" data-scene="ocean"><span class="preset-art ocean-art"><b>〰</b></span><span>Ocean</span><small>Soft waves</small></button><button class="preset-card" data-scene="clouds"><span class="preset-art cloud-art"><b>☁</b></span><span>Cloudscape</span><small>Drifting sky</small></button><button class="preset-card" data-scene="rain"><span class="preset-art rain-art"><b>╱</b></span><span>Rainstorm</span><small>Falling rain</small></button><button class="preset-card" data-scene="orbit"><span class="preset-art orbit-art"><b>◉</b></span><span>Orbit</span><small>Planet motion</small></button></div>
+<div class="settings-block"><div class="section-row"><span class="field-label">MOTION</span><span class="tiny-muted" id="speedValue">1.0×</span></div><input id="speedSlider" class="range" type="range" min="0" max="2" value="1" step="0.1"/><div class="range-labels"><span>Slow</span><span>Fast</span></div></div>
+<div class="settings-block"><div class="section-row"><span class="field-label">LIGHTING</span><span class="tiny-muted" id="lightValue">Warm</span></div><div class="segmented"><button class="segment active" data-light="warm">Warm</button><button class="segment" data-light="cool">Cool</button><button class="segment" data-light="night">Night</button></div></div>
+<div class="export-row"><div><strong>Ready to share?</strong><small>Export a still from your scene.</small></div><button class="export-btn" id="exportBtn">Export PNG <span>↗</span></button></div><p class="device-note"><span>✦</span> All 3D rendering happens locally on this device. No upload required.</p></aside>
+</main><footer class="footer"><span>ANIMATOR LITE · MOBILE STUDIO</span><span>Powered by Three.js.</span></footer><div id="toast" role="status" aria-live="polite"></div></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
