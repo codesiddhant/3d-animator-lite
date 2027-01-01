@@ -40,6 +40,16 @@ https://github.com/user-attachments/assets/e0f02e5c-c566-42cf-94d9-9d1d34b8d9f5
 
 **[Get 3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme)** · [See the characters](https://www.siddhantgour.com/store/3d-characters?utm_source=github&utm_medium=readme) · [All films](https://www.siddhantgour.com/store/films?utm_source=github&utm_medium=readme)
 
+### New: give it a dance video, your characters do the steps
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="media/pro/dance.webp" width="420" alt="A ghost in a saree and a truck driver dance at night with a skeleton, a vampire and monsters, 3D animated film made with code"></a></p>
+
+Give it the link of a dance video, or your own video file. The skill reads the steps and your characters do them, on the beat. Everything runs on your own computer.
+
+You need the **Pro** skill to make dance videos or horror stories. Normal animation videos you can make with the **Lite** version, which is this one.
+
+**[See every step with pictures](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[Get 3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## Why are you paying AI to fix its own mistakes?
 
 You pay one tool for the script. One for the pictures. One for the video, one for the sound, one for the edit. Then a hand has six fingers, a face drifts, the camera goes left instead of right. So you generate again, and you pay again.
