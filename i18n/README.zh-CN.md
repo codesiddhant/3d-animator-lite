@@ -23,6 +23,16 @@ https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
+### 新功能：给它一段舞蹈视频，你的角色就会跳同样的动作
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="../media/pro/dance.webp" width="420" alt="穿纱丽的鬼魂和卡车司机在夜里与骷髅、吸血鬼和怪物一起跳舞，用代码制作的 3D 动画"></a></p>
+
+给它一个舞蹈视频的链接，或者你自己的视频文件。技能会读出舞步，你的角色会跟着节拍跳。一切都在你自己的电脑上运行。
+
+制作舞蹈视频或恐怖故事需要 **Pro** 技能。普通动画视频用 **Lite** 版就能做，也就是这一版。
+
+**[看图了解每一步](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[获取 3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## 为什么要花钱让 AI 改它自己的错误？
 
 视频模型画错一只手、换了一张脸、镜头走偏了，你只能重新生成，再付一次钱。用代码做的影片是一个程序：你说哪里不对，改一行，只重画变化的画面。

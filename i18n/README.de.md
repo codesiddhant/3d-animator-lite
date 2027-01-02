@@ -23,6 +23,16 @@ Diese Filme sind mit **[3D Animator Pro](https://www.siddhantgour.com/store/3d-a
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
+### Neu: gib ihm ein Tanzvideo, und deine Figuren tanzen die Schritte
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="../media/pro/dance.webp" width="420" alt="Ein Geist im Sari und ein Lkw-Fahrer tanzen nachts mit einem Skelett, einem Vampir und Monstern, 3D-Animation aus Code"></a></p>
+
+Gib ihm den Link zu einem Tanzvideo oder deine eigene Videodatei. Der Skill liest die Schritte, und deine Figuren tanzen sie im Takt. Alles läuft auf deinem eigenen Rechner.
+
+Für Tanzvideos und Gruselgeschichten brauchst du den **Pro**-Skill. Normale Animationsvideos machst du mit der **Lite**-Version, also mit dieser hier.
+
+**[Jeden Schritt mit Bildern ansehen](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[3D Animator Pro holen](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## Warum bezahlst du die KI dafür, ihre eigenen Fehler zu beheben?
 
 Beim Videomodell heißt eine falsche Hand, ein anderes Gesicht oder eine Kamera auf Abwegen immer dasselbe: neu generieren, neu bezahlen. Ein Film aus Code ist ein Programm. Du sagst, was nicht stimmt, eine Zeile ändert sich, und nur die geänderten Bilder werden neu gezeichnet.

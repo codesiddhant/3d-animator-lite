@@ -23,6 +23,16 @@ Estes filmes foram feitos com o **[3D Animator Pro](https://www.siddhantgour.com
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
+### Novo: dê um vídeo de dança e seus personagens fazem os passos
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="../media/pro/dance.webp" width="420" alt="Um fantasma de sári e um caminhoneiro dançam à noite com um esqueleto, um vampiro e monstros, animação 3D feita com código"></a></p>
+
+Dê o link de um vídeo de dança ou o seu próprio arquivo de vídeo. O skill lê os passos e seus personagens dançam no ritmo. Tudo roda no seu próprio computador.
+
+Para vídeos de dança ou histórias de terror você precisa do skill **Pro**. Vídeos de animação normais você faz com a versão **Lite**, que é esta.
+
+**[Ver cada passo com imagens](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[Conseguir o 3D Animator Pro](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## Por que pagar para a IA consertar os próprios erros?
 
 Num modelo de vídeo, uma mão errada, um rosto que muda ou uma câmera que falha significam a mesma coisa: gerar de novo e pagar de novo. Um filme feito com código é um programa. Você diz o que está errado, uma linha muda e só as imagens que mudaram são desenhadas de novo.

@@ -23,6 +23,16 @@ https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
+### 新機能：ダンス動画を渡すと、キャラクターが同じ振り付けで踊ります
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="../media/pro/dance.webp" width="420" alt="サリーを着た幽霊とトラック運転手が、夜にガイコツやヴァンパイア、モンスターと踊る、コードで作った 3D アニメーション"></a></p>
+
+ダンス動画のリンクか、自分の動画ファイルを渡してください。スキルが振り付けを読み取り、キャラクターがリズムに合わせて踊ります。処理はすべて自分のパソコンで行われます。
+
+ダンス動画やホラー作品には **Pro** スキルが必要です。普通のアニメーション動画は、この **Lite** 版で作れます。
+
+**[すべての手順を画像で見る](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[3D Animator Pro を手に入れる](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## AI のミスを直すために、なぜお金を払い続けるのか？
 
 動画モデルでは、手がおかしい、顔が変わる、カメラが違う、そのたびに生成し直してまた支払います。コードの映像はプログラムです。どこが違うか言えば一行が変わり、変わった画だけが描き直されます。

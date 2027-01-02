@@ -23,6 +23,16 @@ https://github.com/user-attachments/assets/2af55d00-b76d-4b7d-b6f4-70ebf296b7aa
 
 <p align="center"><a href="https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme"><img src="../media/pro/showreel.webp" width="100%" alt="3D Animator Pro"></a></p>
 
+### 새 기능: 춤 영상을 주면 캐릭터가 그 동작을 따라 춥니다
+
+<p align="center"><a href="https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance"><img src="../media/pro/dance.webp" width="420" alt="사리를 입은 유령과 트럭 기사가 밤에 해골, 뱀파이어, 몬스터들과 춤추는 장면, 코드로 만든 3D 애니메이션"></a></p>
+
+춤 영상 링크나 직접 찍은 영상 파일을 주세요. 스킬이 동작을 읽고 캐릭터가 박자에 맞춰 춤을 춥니다. 모든 과정은 내 컴퓨터에서 실행됩니다.
+
+춤 영상이나 공포 이야기를 만들려면 **Pro** 스킬이 필요합니다. 일반 애니메이션 영상은 지금 보고 있는 **Lite** 버전으로 만들 수 있습니다.
+
+**[모든 단계를 그림으로 보기](https://www.siddhantgour.com/guides/horror-dance-video?utm_source=github&utm_medium=readme&utm_campaign=dance)** · **[3D Animator Pro 받기](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme&utm_campaign=dance)**
+
 ## 왜 AI의 실수를 고치는 데 돈을 내나요?
 
 영상 모델에서는 손이 이상하거나 얼굴이 바뀌거나 카메라가 빗나가면 다시 생성하고 다시 돈을 냅니다. 코드로 만든 영상은 프로그램입니다. 무엇이 틀렸는지 말하면 한 줄이 바뀌고, 바뀐 그림만 다시 그립니다.
